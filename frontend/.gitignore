@@ -1,0 +1,6 @@
+# Frontend specific build output
+dist
+dist-ssr
+
+# Frontend specific local files
+*.local
